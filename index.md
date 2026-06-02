@@ -142,4 +142,8 @@ Email: robmacias@yahoo.com
 
 ---
 
+© 2026 Roberto Macias. All rights reserved. Nudge Budget is a trademark of Roberto Macias.
+
+---
+
 *Nudge Budget is an independent app developed by Roberto Macias. It is not affiliated with, endorsed by, or connected to any financial institution.*
