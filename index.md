@@ -1,4 +1,4 @@
-# Privacy Policy — Nudge Budget
+# Privacy Policy — Nudge Budget™
 
 **Effective Date:** May 13, 2026  
 **Last Updated:** May 13, 2026  
@@ -142,7 +142,7 @@ Email: robmacias@yahoo.com
 
 ---
 
-© 2026 Roberto Macias. All rights reserved. Nudge Budget is a trademark of Roberto Macias.
+© 2026 Roberto Macias. All rights reserved. Nudge Budget™ is a trademark of Roberto Macias.
 
 ---
 
